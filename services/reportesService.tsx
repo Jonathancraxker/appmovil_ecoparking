@@ -38,7 +38,7 @@ export const getReportesService = async () => {
     if (!token) return [];
 
     api.defaults.headers.common['Authorization'] = `Bearer ${token}`;
-    const response = await api.get("/optener-reportes");
+    const response = await api.get("/obtener-reportes");
     return response.data;
 
   } catch (error: any) {
